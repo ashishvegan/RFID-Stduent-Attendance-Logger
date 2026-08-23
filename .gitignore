@@ -1,0 +1,22 @@
+# PHP Exclusions
+/vendor/
+composer.phar
+.phpunit.result.cache
+
+# Config & Secrets Exclusions
+config.php
+config.json
+config.*.php
+config.*.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs & System
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
